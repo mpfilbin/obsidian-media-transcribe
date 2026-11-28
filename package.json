@@ -21,7 +21,7 @@
 	"license": "MIT",
 	"devDependencies": {
 		"@types/cross-spawn": "^6.0.6",
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.10",
 		"builtin-modules": "^5.5.0",
 		"esbuild": "^0.28.2",
 		"eslint": "^10.15.0",
